@@ -8,7 +8,7 @@ import {
 export const HomeFallback: HomeContent = {
   tagline: {
     title: "Your Trusted Local Electrician",
-    subtitle: "30 years of experience you can rely on",
+    subtitle: "35 years of experience you can rely on",
     description:
       "At Kevin Logan Electrical, we believe in providing a competent, professional, and courteous electrical service. Striving to give you results of the highest quality is at our forefront.",
     button_text: "Get in touch",
@@ -19,7 +19,7 @@ export const HomeFallback: HomeContent = {
       "Based in Torbay, North Shore",
       "Professional, Friendly & Approachable",
       "Wide Range of Residential Services",
-      "Affordable $90/hr incl. GST",
+      "Affordable $100/hr incl. GST",
       "Independent",
       "Committed to Sustainability",
       "Satisfaction Guaranteed",
@@ -41,7 +41,7 @@ export const AboutUsFallback: AboutUsContent = {
 export const RateAndServicesFallback: RateAndServicesContent = {
   rate: {
     title: "Standard Rate",
-    text: "Hourly rate — $90/hr incl. GST. Please note an additional travel charge dependent on mileage.",
+    text: "Hourly rate — $100/hr incl. GST. Please note an additional travel charge dependent on mileage.",
   },
   estimates: {
     title: "Estimates",

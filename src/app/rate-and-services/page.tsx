@@ -10,7 +10,7 @@ import classes from "./page.module.css";
 export const metadata: Metadata = {
   title: "Rate & Services | Kevin Logan Electrical - Your Trusted Electrician",
   description:
-    "I offer a wide range of residential services at Kevin Logan Electrical for an affordable rate of $90/hr incl GST.",
+    "I offer a wide range of residential services at Kevin Logan Electrical for an affordable rate of $100/hr incl GST.",
 };
 
 export default async function RateAndServices() {
