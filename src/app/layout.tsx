@@ -13,12 +13,12 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Kevin Logan Electrical - Your Trusted Electrician",
   description:
-    "Kevin Logan Electrical — providing the North Shore with a quality electrical service for over 30 years.",
+    "Kevin Logan Electrical — providing the North Shore with a quality electrical service for over 35 years.",
   metadataBase: new URL("https://www.kevinloganelectrical.co.nz"),
   openGraph: {
     title: "Kevin Logan Electrical - Your Trusted Electrician",
     description:
-      "Providing the North Shore with a quality electrical service for over 30 years.",
+      "Providing the North Shore with a quality electrical service for over 35 years.",
     type: "website",
     url: "https://www.kevinloganelectrical.co.nz",
     siteName: "Kevin Logan Electrical",
